@@ -2,6 +2,8 @@
 
 **Stress-test AI output before it reaches a decision-maker.**
 
+Built by [Michael Joseph](https://michaeljoseph.ai) for institutions across the US and EMEA, including Lebanon and the Gulf.
+
 Crucible Lite is a lightweight, public version of **Crucible** — [Michael Joseph's](https://michaeljoseph.ai) method for **adversarial verification of AI systems and analysis**. It applies independent, skeptical review across multiple lenses to surface what is *fragile, unproven, or wrong* — while it's still cheap to fix, not after it has shipped.
 
 > AI and analysis fail most expensively at the **last mile** — in front of a board, a regulator, or a codebase, where a plausible answer turns out to be wrong under pressure. The people who built it are the least able to see its blind spots. Crucible finds those failures first.
